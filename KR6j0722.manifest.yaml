@@ -1,0 +1,39 @@
+canonical_identifier: bkk:krp/KR6j0722/v1
+canonical_location: https://kanripo.org/bkk/KR6j0722/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 楞嚴經寶鏡疏科文
+  identifiers:
+    alt_id:
+    - X16n0314
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X16/X16n0314.xml
+    old_id: X16n0314
+  edition:
+    short: bkk
+assets:
+  parts:
+  - {seq: 0, filename: KR6j0722_000.yaml, hash: 'sha256:f896cf30af4af622323f08e4d6a27cb3d85e2503c28da595eb565e70236c6b7f'}
+  - {seq: 1, filename: KR6j0722_001.yaml, hash: 'sha256:1cd2fd1899b60ce51b12b6f574db27f8077d4fd6d0bfb4c92d564fbc1498e615'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6j0722_001.markers.yaml, hash: 'sha256:6262f24b48b569bb18bd5b6a0f4d065ca0f9c8775c3a0d2289891e8f6bb6aa2d'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6j0722_X_001-juan-start
+    span:
+    - body
+    - 0
+    - 5798
+  label: 大佛頂首楞嚴經寶鏡疏科
+  type: juan
+  level: 1
+hash: sha256:30c937401369ffdbec7efd9fe001b3372d3ca963d325b35938107abdea79b0d2
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+editions:
+- short: X

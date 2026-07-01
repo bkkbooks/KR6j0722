@@ -1,0 +1,38 @@
+canonical_identifier: bkk:krp/KR6j0722/X/v1
+canonical_location: https://kanripo.org/bkk/KR6j0722/X/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 楞嚴經寶鏡疏科文
+  identifiers:
+    krp: KR6j0722
+    cbeta: X16n0314
+    cbeta_old_id: X16n0314
+    authorityid: CA0001961
+    json_key: X0314
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X16/X16n0314.xml
+    old_id: X16n0314
+  edition:
+    short: X
+assets:
+  parts:
+  - {seq: 0, filename: KR6j0722_000-X.yaml, hash: 'sha256:f896cf30af4af622323f08e4d6a27cb3d85e2503c28da595eb565e70236c6b7f'}
+  - {seq: 1, filename: KR6j0722_001-X.yaml, hash: 'sha256:47269bb41fb114ebb4d4bb8eda0a992f4e868267f679c368a7ea6d2cf59e969b'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6j0722_000-X.markers.yaml, hash: 'sha256:2e49998e24a3c09f4b3cca0751cf767d042a4df8ef3d4ffbebe060aabad03a12'}
+  - {seq: 1, role: markers, filename: assets/KR6j0722_001-X.markers.yaml, hash: 'sha256:0a8a781662cd0feb7a2a3cfaebe68b2f90d14e2c01237694b3784538df65c6fc'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6j0722_X_001-juan-start
+    span:
+    - body
+    - 0
+    - 5798
+  label: 大佛頂首楞嚴經寶鏡疏科
+  type: juan
+  level: 1
+hash: sha256:aced2af84afc30c2602e5faf537e770f797638b1093e8ce4e041cf46cc0c91b9

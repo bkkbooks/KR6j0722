@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6j0722/x/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 楞嚴經寶鏡疏科文
+  edition:
+    short: x
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X16/X16n0314.xml
+    old_id: X16n0314
+hash: sha256:f896cf30af4af622323f08e4d6a27cb3d85e2503c28da595eb565e70236c6b7f
