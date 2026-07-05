@@ -17,9 +17,10 @@ metadata:
 assets:
   parts:
   - {seq: 0, filename: KR6j0722_000.yaml, hash: 'sha256:f896cf30af4af622323f08e4d6a27cb3d85e2503c28da595eb565e70236c6b7f'}
-  - {seq: 1, filename: KR6j0722_001.yaml, hash: 'sha256:1cd2fd1899b60ce51b12b6f574db27f8077d4fd6d0bfb4c92d564fbc1498e615'}
+  - {seq: 1, filename: KR6j0722_001.yaml, hash: 'sha256:47269bb41fb114ebb4d4bb8eda0a992f4e868267f679c368a7ea6d2cf59e969b'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6j0722_001.markers.yaml, hash: 'sha256:6262f24b48b569bb18bd5b6a0f4d065ca0f9c8775c3a0d2289891e8f6bb6aa2d'}
+  - {seq: 0, role: markers, filename: assets/KR6j0722_000.markers.yaml, hash: 'sha256:883cf2c931bcfe6bfb73b044800cc3dfe605985a7baf8cfc42295afa40344d17'}
+  - {seq: 1, role: markers, filename: assets/KR6j0722_001.markers.yaml, hash: 'sha256:c1c3b57ea079144fd6d96cb4e6d1a8810d6114d960aef6c6de9d2c650bad1656'}
 table_of_contents:
 - ref:
     seq: 1
@@ -31,9 +32,6 @@ table_of_contents:
   label: 大佛頂首楞嚴經寶鏡疏科
   type: juan
   level: 1
-hash: sha256:30c937401369ffdbec7efd9fe001b3372d3ca963d325b35938107abdea79b0d2
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:bce2f77b27751204c2ead49ccfeac6723f71605453aafda4e19a4a6435f9952b
 editions:
 - short: X
